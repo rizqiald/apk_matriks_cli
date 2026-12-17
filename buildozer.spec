@@ -1,6 +1,6 @@
 [app]
-title = Kasir Terminal
-package.name = kasirterminal
+title = Analisis Matriks
+package.name = analisismatriks
 package.domain = org.kampus
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
